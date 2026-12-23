@@ -1,11 +1,14 @@
-
-# Olá, eu sou Lucas Ribeiro! 👋
-
 ### Analista de TI | Desenvolvimento de Software, Automação e Inteligência Artificial
 
-Sou profissional de Tecnologia da Informação, com experiência em gerenciamento de projetos, processos empresariais, sistemas ERP, bancos de dados e integração entre sistemas.
+Sou bacharel em Sistemas de Informação pelo Centro Universitário UniAcademia e profissional de Tecnologia da Informação, com experiência em gerenciamento de projetos, processos empresariais, sistemas ERP, bancos de dados e integração entre sistemas.
 
 Atualmente, estou direcionando meu desenvolvimento profissional para a engenharia de software, automação de processos e inteligência artificial, com foco na construção de soluções que aumentem a produtividade, reduzam atividades operacionais e resolvam problemas reais de negócio.
+
+## 🎓 Formação acadêmica
+
+**Bacharelado em Sistemas de Informação**
+
+Centro Universitário UniAcademia
 
 ## 🎯 Áreas de atuação e interesse
 
@@ -50,7 +53,7 @@ Atualmente, estou direcionando meu desenvolvimento profissional para a engenhari
 
 ## 💼 Objetivos profissionais
 
-Desenvolver soluções tecnológicas eficientes, escaláveis e seguras, combinando conhecimentos técnicos e visão de negócio para gerar valor às organizações.
+Desenvolver soluções tecnológicas eficientes, escaláveis e seguras, combinando conhecimentos técnicos, visão estratégica e entendimento dos processos de negócio para gerar valor às organizações.
 
 Disponível para projetos freelancers, desenvolvimento de soluções personalizadas e parcerias profissionais.
 
@@ -60,4 +63,4 @@ Juiz de Fora, Minas Gerais, Brasil.
 
 ---
 
-Transformando desafios empresariais em soluções tecnológicas.
+**Transformando desafios empresariais em soluções tecnológicas.**
